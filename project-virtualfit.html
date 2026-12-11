@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VirtualFit 3D-примерочная одежды, проект Анастасии Чирковой">
+  <title>VirtualFit 3D-примерочная одежды | Анастасия Чиркова</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./portfolio.css">
+</head>
+
+<body class="project-detail-page" id="top">
+  <header class="site-header shell">
+    <a class="brand" href="./index.html">Анастасия Чиркова</a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="./index.html#projects">Проекты</a>
+      <a class="nav-about" href="./index.html#about">Обо мне</a>
+      <a class="btn-aurora btn-aurora--sm" href="https://t.me/meSunflowerri"><span>Связаться</span></a>
+    </nav>
+  </header>
+
+  <main class="shell project-detail-main">
+    <article class="project-detail">
+      <div class="project-detail-copy">
+        <p class="project-detail-back"><a href="./index.html#projects">← Все проекты</a></p>
+
+        <h1>VirtualFit 3D-примерочная одежды</h1>
+
+        <a class="btn-aurora" href="https://ananas11please.github.io/design_catalog/" target="_blank" rel="noopener noreferrer">
+          <span>Тестовая версия для просмотра</span>
+        </a>
+
+        <div class="project-detail-description">
+          <p>
+            <strong>Контекст.</strong> VirtualFit представляет собой веб-приложение для виртуальной примерки одежды на цифровом манекене. Оно создано для учебного процесса кафедры дизайна, где студенты собирают коллекции, а преподаватели оценивают посадку и сочетаемость вещей без физического пошива.
+          </p>
+          <p>
+            <strong>Структура.</strong> В системе четыре основные страницы: вход, главный экран с 3D-примерочной, добавление модели в базу и раздел коллекций. В примерочной каталог с фильтрами расположен слева, манекен в центре, управление слоями образа и фоном справа.
+          </p>
+          <p>
+            <strong>Функции.</strong> Пользователь загружает модель в формате GLB, система автоматически ставит её на манекен по выбранной категории. Можно комбинировать одежду, обувь, головные уборы и аксессуары, менять материалы и сохранять образ в коллекцию. Каталог фильтруется по категории, ткани, стилю и цвету.
+          </p>
+          <p>
+            <strong>Технологии.</strong> Клиентская часть написана на HTML, CSS и JavaScript, 3D-сцена работает на Three.js с модулями GLTFLoader и OrbitControls. Модели готовятся через сканирование в Polycam или Kiri Engine, ретопологию в Blender и экспорт в GLB. Метаданные каталога хранятся в базе данных.
+          </p>
+          <p>
+            <strong>Генерация кода.</strong> Часть кода и интерфейсных решений собиралась с помощью ИИ в Qwen. Нейросеть помогала быстро строить структуру страниц, писать скрипты загрузки моделей, настраивать фильтры и переключатели слоёв. Готовые решения проверялись и дорабатывались вручную под реальную 3D-сцену.
+          </p>
+          <p>
+            <strong>Результат.</strong> Работающий прототип, где целый образ собирается за пару минут и показывается на выставке без физической примерки. Система сокращает время оценки посадки и хранит студенческие коллекции в едином каталоге.
+          </p>
+        </div>
+
+        <p class="project-detail-year">Дизайн и разработка · Год: 2026</p>
+      </div>
+
+      <div class="project-detail-gallery">
+        <figure class="detail-media detail-media--photo">
+          <img src="./images/virtualfit.png" alt="VirtualFit 3D-примерочная одежды">
+        </figure>
+        <figure class="detail-media detail-media--wide detail-media--photo">
+          <img src="./images/virtualfit2.png" alt="VirtualFit 3D-примерочная одежды">
+        </figure>
+        <figure class="detail-media detail-media--photo">
+          <img src="./images/virt_fit_screen.png" alt="Экран каталога VirtualFit">
+        </figure>
+        <figure class="detail-media detail-media--wide detail-media--video">
+          <video src="./images/virtualfit_великий_устюг.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Видео работы VirtualFit"></video>
+        </figure>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer shell" id="contact">
+    <span class="footer-note">© 2026 Анастасия Чиркова</span>
+    <nav class="footer-nav" aria-label="Социальные сети">
+      <a href="https://t.me/meSunflowerri" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a href="mailto:">Почта</a>
+    </nav>
+    <a class="footer-top" href="#top">Наверх</a>
+  </footer>
+</body>
+</html>

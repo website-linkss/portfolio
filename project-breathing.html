@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Интерактивный экран дыхательной практики, проект Анастасии Чирковой">
+  <title>Интерактивный экран дыхательной практики | Анастасия Чиркова</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./portfolio.css">
+</head>
+
+<body class="project-detail-page" id="top">
+  <header class="site-header shell">
+    <a class="brand" href="./index.html">Анастасия Чиркова</a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="./index.html#projects">Проекты</a>
+      <a class="nav-about" href="./index.html#about">Обо мне</a>
+      <a class="btn-aurora btn-aurora--sm" href="https://t.me/meSunflowerri"><span>Связаться</span></a>
+    </nav>
+  </header>
+
+  <main class="shell project-detail-main">
+    <article class="project-detail">
+      <div class="project-detail-copy">
+        <p class="project-detail-back"><a href="./index.html#projects">← Все проекты</a></p>
+
+        <h1>Интерактивный экран дыхательной практики</h1>
+
+        <a class="btn-aurora" href="#" target="_blank" rel="noopener noreferrer">
+          <span>Просмотреть проект</span>
+        </a>
+
+        <div class="project-detail-description">
+          <p>
+            <strong>Задача.</strong> Разработать тестовый интерактивный экран, который ведёт человека через дыхательную практику. Нужно было передать спокойствие, премиальность и показать сам ритм дыхания, а не просто таймер.
+          </p>
+          <p>
+            <strong>Нейросети.</strong> Экран создан через вайбкодинг. Использовались Qwen и Grok для кода, шейдеров, ASCII графики и перебора анимационных решений. Нейросети помогли быстро пройти много итераций по движению кольца, таймингу фаз и визуальному языку.
+          </p>
+          <p>
+            <strong>Концепция.</strong> В основе метафора тихого дыхания и воды. Тёмный зелёный фон, мягкий свет, персиковый блик и много воздуха. Кольцо собрано как 3D объект из ASCII глифов, поэтому выглядит одновременно цифровым и живым. Типографика Manrope, крупные фазы, спокойный счётчик. Атмосфера тихая, тёплая, премиальная.
+          </p>
+          <p>
+            <strong>Решение.</strong> Тихое интро, центральное кольцо, фазы Breathe in, Hold, Breathe out, счётчик, кнопка старта и короткая сессия из четырёх дыханий. Кольцо дышит по фазам, меняет радиус и слегка наклоняется за курсором. ASCII глифы плывут рябью вокруг курсора. Слова фаз появляются с лёгким блюром, счётчик идёт по времени. При старте сессии интерфейс уходит, остаётся только ритм. Всё движение собрано на GSAP.
+          </p>
+          <p>
+            <strong>Результат.</strong> Получился интерактивный экран с живым дыхательным ритмом, который можно масштабировать на другие практики и сценарии. Он показывает ощущение спокойствия и контроля над темпом.
+          </p>
+        </div>
+
+        <p class="project-detail-year">Вайбкодинг и дизайн · Год: 2026</p>
+      </div>
+
+      <div class="project-detail-gallery">
+        <figure class="detail-media ph-6"></figure>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer shell" id="contact">
+    <span class="footer-note">© 2026 Анастасия Чиркова</span>
+    <nav class="footer-nav" aria-label="Социальные сети">
+      <a href="https://t.me/meSunflowerri" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a href="mailto:">Почта</a>
+    </nav>
+    <a class="footer-top" href="#top">Наверх</a>
+  </footer>
+</body>
+</html>

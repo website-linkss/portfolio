@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфолио веб-дизайнера Анастасии Чирковой">
+  <title>Проекты | Анастасия Чиркова</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./portfolio.css">
+</head>
+
+<body class="projects-page" id="top">
+  <header class="site-header shell">
+    <a class="brand" href="./projects.html">Анастасия Чиркова</a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#projects" aria-current="page">Проекты</a>
+      <a class="nav-about" href="#about">Обо мне</a>
+      <a class="btn-aurora btn-aurora--sm" href="https://t.me/meSunflowerri"><span>Связаться</span></a>
+    </nav>
+  </header>
+
+  <!-- Секция «Обо мне», 50% высоты экрана -->
+  <section class="about shell" id="about" aria-labelledby="about-title">
+    <h2 id="about-title" class="sr-only">Обо мне</h2>
+
+    <!-- Фото по центру, прямоугольник со скруглением.
+         Файл: images/photo_avatar.jpg -->
+    <img class="about-photo" src="./images/photo_avatar.jpg" alt="Анастасия Чиркова">
+
+    <p class="about-lead">
+      Привет! Меня зовут Настя.
+      <span class="about-lead-rest">Я веб-дизайнер и&nbsp;создаю дизайн как цельную
+      историю, которая через визуал подогревает интерес клиентов!</span>
+    </p>
+
+    <p class="about-approach">
+      <span class="highlight">Мой подход: визуальная гармония + продуманная структура = дизайн,
+      который притягивает, убеждает и продаёт.</span>
+    </p>
+  </section>
+
+  <main class="shell projects-main" id="projects">
+    <section aria-labelledby="projects-title">
+      <div class="page-heading">
+        <h1 id="projects-title">Проекты <span class="projects-count">8</span></h1>
+
+        <div class="project-filters" role="group" aria-label="Фильтры проектов">
+          <button class="project-filter" type="button" data-filter="all" aria-pressed="true">все</button>
+          <button class="project-filter" type="button" data-filter="sites" aria-pressed="false">сайты</button>
+          <button class="project-filter" type="button" data-filter="vibe-coding" aria-pressed="false">вайбкодинг</button>
+          <button class="project-filter" type="button" data-filter="product-design" aria-pressed="false">продуктовый дизайн</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <!-- Карточка 6 -->
+        <article class="project-card" data-categories="vibe-coding">
+          <a class="project-card-link" href="./project-breathing.html">
+            <div class="project-image project-image--breath project-image--contain">
+              <img src="./images/breath.PNG" alt="Интерактивный экран дыхательной практики" loading="lazy">
+            </div>
+            <h3>Интерактивный экран дыхательной практики</h3>
+          </a>
+        </article>
+
+        <!-- Карточка 7 -->
+        <article class="project-card" data-categories="vibe-coding">
+          <a class="project-card-link" href="./project-animations.html">
+            <div class="project-image project-image--video">
+              <video src="./images/video (2).mp4" autoplay muted loop playsinline preload="metadata" aria-label="Интерактивные анимации"></video>
+            </div>
+            <h3>Интерактивные сценарии и анимации</h3>
+          </a>
+        </article>
+        
+        <!-- Карточка 1 -->
+        <article class="project-card" data-categories="sites">
+          <a class="project-card-link" href="./project-ai.html">
+            <div class="project-image project-image--photo project-image--cover">
+              <img src="./images/ииаватар.jpg" alt="Сайт ИИ диагностики" loading="lazy">
+            </div>
+            <h3>Сайт ИИ диагностики</h3>
+          </a>
+        </article>
+
+        <!-- Карточка 2 -->
+        <article class="project-card" data-categories="sites">
+          <a class="project-card-link" href="./project-furniture.html">
+            <div class="project-image project-image--photo">
+              <img src="./images/Des_mebel.png" alt="Сайт дизайнерской мебели" loading="lazy">
+            </div>
+            <h3>Сайт дизайнерской мебели</h3>
+          </a>
+        </article>
+
+        <!-- Карточка 3 -->
+        <article class="project-card" data-categories="sites">
+          <a class="project-card-link" href="./project-portfolio.html">
+            <div class="project-image project-image--photo project-image--portfolio">
+              <img src="./images/дизайн_порт.png" alt="Сайт для веб-дизайнера, портфолио" loading="lazy">
+            </div>
+            <h3>Сайт для веб-дизайнера, портфолио</h3>
+          </a>
+        </article>
+
+        <!-- Новая карточка -->
+        <article class="project-card" data-categories="sites">
+          <a class="project-card-link" href="./project-host.html">
+            <div class="project-image project-image--photo project-image--host">
+              <img src="./images/ведущий.png" alt="Сайт ведущего мероприятий" loading="lazy">
+            </div>
+            <h3>Сайт ведущего мероприятий</h3>
+          </a>
+        </article>
+
+        <!-- Карточка 4 -->
+        <article class="project-card" data-categories="product-design">
+          <a class="project-card-link" href="./project-ebs.html">
+            <div class="project-image project-image--photo project-image--ebs">
+              <img src="./images/ЕБС.png" alt="Иммерсивный интерфейс ЕБС" loading="lazy">
+            </div>
+            <h3>Иммерсивный интерфейс ЕБС</h3>
+          </a>
+        </article>
+
+        <!-- Карточка 5 -->
+        <article class="project-card" data-categories="vibe-coding">
+          <a class="project-card-link" href="./project-virtualfit.html">
+            <div class="project-image project-image--photo project-image--virtualfit">
+              <img src="./images/virtualfit.png" alt="VirtualFit 3D-примерочная одежды" loading="lazy">
+            </div>
+            <h3>VirtualFit 3D-примерочная одежды</h3>
+          </a>
+        </article>
+
+  
+      </div>
+
+      <p class="projects-empty" hidden>В этой категории пока нет проектов.</p>
+      <p class="sr-only" id="project-results-status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer shell" id="contact">
+    <span class="footer-note">© 2026 Анастасия Чиркова</span>
+    <nav class="footer-nav" aria-label="Социальные сети">
+      <a href="https://t.me/meSunflowerri" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <a href="mailto:">Почта</a>
+    </nav>
+    <a class="footer-top" href="#top">Наверх</a>
+  </footer>
+
+  <script>
+    (function () {
+      var filters = Array.prototype.slice.call(document.querySelectorAll('.project-filter'));
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.project-card'));
+      var empty = document.querySelector('.projects-empty');
+      var status = document.getElementById('project-results-status');
+
+      filters.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var wasActive = btn.getAttribute('aria-pressed') === 'true';
+          var filter = wasActive ? 'all' : btn.dataset.filter;
+          var shown = 0;
+
+          filters.forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b.dataset.filter === filter));
+          });
+
+          cards.forEach(function (card) {
+            var cats = (card.dataset.categories || '').split(/\s+/);
+            var match = filter === 'all' || cats.indexOf(filter) !== -1;
+            card.hidden = !match;
+            if (match) shown++;
+          });
+
+          if (empty) empty.hidden = shown !== 0;
+          if (status) status.textContent = 'Показано проектов: ' + shown;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
